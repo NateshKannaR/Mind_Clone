@@ -1,0 +1,72 @@
+# Core Neural Simulation
+brian2==2.5.4
+nest-simulator==3.5
+neuron==8.2.2
+nengo==3.2.0
+snntorch==0.6.2
+
+# Neuromorphic Computing
+lava-nc==0.8.0
+rockpool==2.7.1
+
+# Quantum Computing
+qiskit==0.45.0
+cirq==1.2.0
+pennylane==0.32.0
+qiskit-aer==0.12.2
+
+# High-Performance Computing
+cupy==12.2.0
+numba==0.58.1
+mpi4py==3.1.4
+dask[complete]==2023.9.2
+
+# Brain Data Processing
+nibabel==5.1.0
+nilearn==0.10.1
+mne==1.5.1
+dipy==1.7.0
+connectome-workbench==1.5.0
+
+# Deep Learning & AI
+torch==2.1.0
+tensorflow==2.13.0
+jax==0.4.16
+flax==0.7.4
+optax==0.1.7
+
+# Graph Neural Networks
+torch-geometric==2.4.0
+dgl==1.1.2
+networkx==3.1
+igraph==0.10.8
+
+# Visualization & Interfaces
+plotly==5.17.0
+mayavi==4.8.1
+vtk==9.3.0
+pyvista==0.42.3
+napari==0.4.18
+
+# Brain-Computer Interface
+psychopy==2023.2.3
+pylsl==1.16.1
+brainflow==5.10.1
+
+# Data Management
+h5py==3.9.0
+zarr==2.16.1
+xarray==2023.9.0
+pandas==2.1.1
+numpy==1.25.2
+
+# Security & Encryption
+cryptography==41.0.4
+pycryptodome==3.19.0
+keyring==24.2.0
+
+# Development Tools
+pytest==7.4.2
+black==23.9.1
+mypy==1.5.1
+jupyter==1.0.0
